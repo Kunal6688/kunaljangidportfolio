@@ -1,0 +1,164 @@
+@layer base {
+  :root {
+    /* FolioFlow Light Theme */
+    --background: 30 20% 97%;
+    /* #FDF8F3 Cream */
+    --foreground: 222.2 84% 4.9%;
+    /* Slate 900 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 199 89% 48%;
+    /* #0EA5E9 Sky 500 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 199 89% 48%;
+    /* Using Primary as Secondary for consistency */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Slate 500 */
+
+    --accent: 199 89% 48%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 199 89% 48%;
+
+    --radius: 0.75rem;
+
+    --gradient-start: #0EA5E9;
+    --gradient-end: #3B82F6;
+
+    /* --- Resume Section --- */
+    --resume-bg: #FDF8F3;
+    --resume-card: #E8F4FC;
+    --resume-text-primary: #2C3E50;
+    --resume-text-secondary: #4A90E2;
+    --resume-text-muted: #7F8C8D;
+    --resume-border: rgba(74, 144, 226, 0.1);
+    --resume-progress-fill: #4A90E2;
+    --resume-progress-bg: #E0E0E0;
+
+    /* --- Testimonials Section --- */
+    --test-bg-start: #4A90E2;
+    --test-bg-end: #64B5F6;
+    --test-card: #FFFFFF;
+    --test-title-main: #FFFFFF;
+    --test-title-accent: #B3E5FC;
+    --test-subtitle: rgba(255, 255, 255, 0.85);
+    --test-quote: #607D8B;
+    --test-stars: #FFC107;
+    --test-name: #263238;
+
+    /* --- FAQ Section --- */
+    --faq-bar: #4A90E2;
+    --faq-bg: #FDF8F3;
+    --faq-title-dark: #2C3E50;
+    --faq-title-blue: #4A90E2;
+    --faq-badge-blue-bg: #4A90E2;
+    --faq-badge-blue-text: #FFFFFF;
+    --faq-badge-light-bg: #E3F2FD;
+    --faq-badge-light-text: #2C3E50;
+    --faq-answer: #607D8B;
+
+    /* --- Contact Section --- */
+    --contact-gradient-start: #2196F3;
+    --contact-gradient-end: #64B5F6;
+    --contact-title: #FFFFFF;
+    --contact-card-bg: rgba(255, 255, 255, 0.08);
+    --contact-card-border: rgba(255, 255, 255, 0.1);
+    --contact-text: #FFFFFF;
+    --contact-label: #E3F2FD;
+    --contact-accent: #B3E5FC;
+    --contact-icon-bg: rgba(255, 255, 255, 0.15);
+    --contact-social-icon: #FFFFFF;
+  }
+
+  .dark {
+    /* Dark Mode (Preserved but adapted) */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 199 89% 48%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 199 89% 48%;
+
+    --gradient-start: #0EA5E9;
+    --gradient-end: #3B82F6;
+
+    /* --- Resume Section (Dark) --- */
+    --resume-bg: #0F172A;
+    --resume-card: #1E293B;
+    --resume-text-primary: #F8FAFC;
+    --resume-text-secondary: #60A5FA;
+    --resume-text-muted: #94A3B8;
+    --resume-border: rgba(148, 163, 184, 0.2);
+    --resume-progress-fill: #3B82F6;
+    --resume-progress-bg: #334155;
+
+    /* --- Testimonials Section (Dark) --- */
+    --test-bg-start: #0F172A;
+    --test-bg-end: #1E293B;
+    --test-card: #1E293B;
+    --test-title-main: #F8FAFC;
+    --test-title-accent: #60A5FA;
+    --test-subtitle: rgba(248, 250, 252, 0.8);
+    --test-quote: #CBD5E1;
+    --test-stars: #FBBF24;
+    --test-name: #F8FAFC;
+
+    /* --- FAQ Section (Dark) --- */
+    --faq-bar: #0F172A;
+    --faq-bg: #0F172A;
+    --faq-title-dark: #F8FAFC;
+    --faq-title-blue: #60A5FA;
+    --faq-badge-blue-bg: #3B82F6;
+    --faq-badge-blue-text: #FFFFFF;
+    --faq-badge-light-bg: #1E293B;
+    --faq-badge-light-text: #F8FAFC;
+    --faq-answer: #94A3B8;
+
+    /* --- Contact Section (Dark) --- */
+    --contact-gradient-start: #0F172A;
+    --contact-gradient-end: #1E293B;
+    --contact-title: #F8FAFC;
+    --contact-card-bg: rgba(30, 41, 59, 0.8);
+    --contact-card-border: rgba(148, 163, 184, 0.2);
+    --contact-text: #F8FAFC;
+    --contact-label: #94A3B8;
+    --contact-accent: #60A5FA;
+    --contact-icon-bg: rgba(148, 163, 184, 0.2);
+    --contact-social-icon: #F8FAFC;
+  }
+}
